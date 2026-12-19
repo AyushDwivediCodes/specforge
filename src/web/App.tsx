@@ -153,7 +153,7 @@ export default function App() {
             <span className="brand-mark">SF</span>
             <div>
               <h1>SpecForge</h1>
-              <p className="subtitle">Raw client notes &rarr; delivery-ready engineering plan</p>
+              <p className="subtitle">Client notes to engineering plans</p>
             </div>
           </div>
           <span className="pill">TypeScript · React · Hono · Gemini · Zod</span>
@@ -164,7 +164,7 @@ export default function App() {
         <section className="card input-card">
           <form onSubmit={handleGenerate}>
             <div className="form-header">
-              <label htmlFor="requirements">Client Requirements / Meeting Notes</label>
+              <label htmlFor="requirements">Client requirements or meeting notes</label>
               <button type="button" className="btn btn-ghost" onClick={handleLoadSample}>
                 Load sample brief
               </button>
@@ -174,7 +174,7 @@ export default function App() {
               id="requirements"
               value={requirements}
               onChange={(e) => setRequirements(e.target.value)}
-              placeholder="Paste raw client goals, workflows, constraints, user roles, or discovery call notes..."
+              placeholder="Paste the client brief, including goals, workflows, and constraints."
               rows={7}
               maxLength={6000}
             />
@@ -201,7 +201,7 @@ export default function App() {
               </div>
 
               <button type="submit" className="btn btn-primary" disabled={loading}>
-                {loading ? "Generating plan…" : "Generate delivery plan"}
+                {loading ? "Generating plan…" : "Generate plan"}
               </button>
             </div>
 
@@ -275,7 +275,7 @@ function PlanView({
     <div className="results">
       {meta.mode === "demo" && (
         <div className="alert alert-demo" role="status">
-          <strong>Demo mode:</strong> Running with the deterministic mock planner because no{" "}
+          <strong>Demo mode:</strong> Showing a sample plan because no{" "}
           <code>GEMINI_API_KEY</code> is configured on this server.
         </div>
       )}
@@ -316,7 +316,7 @@ function PlanView({
           </div>
           <div className="stat">
             <span className="stat-val">{totalDays}d</span>
-            <span className="stat-lbl">Est. Timeline</span>
+            <span className="stat-lbl">Estimated duration</span>
           </div>
         </div>
 
