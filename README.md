@@ -4,8 +4,6 @@
 
 SpecForge turns client notes into an engineering plan. Paste a brief, choose a project type, and generate user stories, acceptance criteria, a data model, API endpoints, milestones, and risks. The plan also lists assumptions and questions to discuss with the client.
 
-![SpecForge showing a generated plan](docs/screenshot.png)
-
 ## Run locally
 
 Install Node.js 22 and run the following from the repository root.

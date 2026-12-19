@@ -156,7 +156,6 @@ export default function App() {
               <p className="subtitle">Client notes to engineering plans</p>
             </div>
           </div>
-          <span className="pill">TypeScript · React · Hono · Gemini · Zod</span>
         </div>
       </header>
 
@@ -301,7 +300,7 @@ function PlanView({
 
         <p className="summary-text">{plan.summary}</p>
 
-        <div className="stats-row">
+          <div className="stats-row" aria-label="Plan totals">
           <div className="stat">
             <span className="stat-val">{plan.userStories.length}</span>
             <span className="stat-lbl">User Stories</span>
@@ -316,7 +315,7 @@ function PlanView({
           </div>
           <div className="stat">
             <span className="stat-val">{totalDays}d</span>
-            <span className="stat-lbl">Estimated duration</span>
+            <span className="stat-lbl">Milestone days</span>
           </div>
         </div>
 
