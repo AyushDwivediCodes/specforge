@@ -1,0 +1,30 @@
+{
+  "name": "specforge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Turn raw client requirements into a delivery-ready engineering plan (user stories, data model, REST API, milestones, risks).",
+  "scripts": {
+    "dev:web": "vite",
+    "dev:api": "wrangler dev --port 8787",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "hono": "^4.9.10",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0",
+    "vitest": "^3.0.7",
+    "wrangler": "^4.44.0"
+  }
+}
